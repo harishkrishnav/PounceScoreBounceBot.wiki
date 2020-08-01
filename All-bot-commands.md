@@ -5,7 +5,7 @@ Commands are all things you exclaim to the bot. They all begin with `!`. You can
 | --- | --- |
 | `!join` | Assigned to a team that has the smallest number of members. If multiple such teams exist, one of them is picked at random. |
 | `!join teamNumber` like `!join 10` | Assigned to specifically teamNumber
-| `!unjoin` | To remove themselves from a team (like if they entered an incorrect teamNumber
+| `!unjoin` | To remove themselves from a team (like if they entered an incorrect teamNumber)
 | `!p some guess` or `!pounce some guess` | Send the **pounce** "some guess" to the quizmaster along with the person and team number that pounced. Avoid punctuation for the surest results. Do not forget the space after `!p` and the first word of the answer.
 | `!b some guess` or `!bounce some guess` | Sends the **bounce** "some guess" to all the teams and the quizmaster. Avoid punctuation for the surest results. Do not forget the space after `!p` and the first word of the answer.
 | `!nice` or `!hail` | Tells the quizmaster "nice question"
@@ -34,6 +34,7 @@ All the following commands can be called by a quizmaster. The score commands can
 | `!minus points list of teams` like `!minus 5 t2` | Similar to the above but subtracts. In this example, 5 points is deducted from team2
 | `!resetScores` | All scores reset to 0
 | `!scoretable` | Refills the points-table messages with the latest scores. Needed if the entire thing did not load correctly
+
 
 ## For the admin
 | Command | What does it do? |
