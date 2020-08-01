@@ -12,7 +12,7 @@ Commands are all things you exclaim to the bot. They all begin with `!`. You can
 | `!shout some words` | Sends all teams and the quizmaster the message "some words" 
 | `!scores` | A table of the scores. If the number of teams is small, also shows the team members.
 
-All the following commands can be called by a quizmaster. The score commands can also be called by a scorer.
+**All the following commands can be called by a quizmaster. The score commands can also be called by a scorer.**
 
 ## For the quizmaster
 | Command | What does it do? |
