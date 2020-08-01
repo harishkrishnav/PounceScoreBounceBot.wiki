@@ -1,6 +1,6 @@
 This is the easier method to set everything up on a Windows system without any git pulls, python installs, and setting up environment variables. I suspect it should take around 20 minutes including downloads. Make sure you follow the instructions in order and you don't miss any of them. If you're on a Mac, send me a message (ask the one who sent you a link to this page for Harish's contact) and I can help set it up for you. If you are using Linux, you probably don't need this tutorial.
 
-If you wish to show me gratitude for coding this bot, please send quizzes! I love them all. 
+**If you wish to show me gratitude for coding this bot, please send quizzes! I love them all.**
 
 ## Server creation
 1. If you don't have an account created on [discord.com](https://discord.com), go ahead and create one.
