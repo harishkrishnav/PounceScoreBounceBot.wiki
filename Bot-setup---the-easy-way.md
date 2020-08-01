@@ -26,5 +26,5 @@ This is the easier method to set everything up on a Windows system without any g
 ## Running the bot subsequently
 * Double click quizbot.exe . That's it.
 
-## Bot commands, tips and tricks
+## Bot commands
 * Check out this wiki page
