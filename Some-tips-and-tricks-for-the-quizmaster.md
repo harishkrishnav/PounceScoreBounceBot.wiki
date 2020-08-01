@@ -9,3 +9,4 @@
 * Use the command `!cp` or `!pc` to send a notice to all teams that pounces have closed
 * At any time (even when the quiz is not started), you can run the command `!archiveAll` to save all team chats into text files in case you want to refer to them later.
 * Use the command `!resetRoles` to remove all team roles and `!kickAll` to remove non-quizmasters from the server. Those kicked out will need another invite link to join. 
+* If you want to livestream the quiz, follow [these instructions](https://imgur.com/a/z9ivFLj)
