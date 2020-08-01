@@ -27,4 +27,4 @@ This is the easier method to set everything up on a Windows system without any g
 * Double click quizbot.exe . That's it.
 
 ## Bot commands
-* Check out this wiki page
+* Check out [this wiki page](https://github.com/harishkrishnav/PounceScoreBounceBot/wiki/All-bot-commands)
