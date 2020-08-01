@@ -1,1 +1,1 @@
-Please message me (Harish) on WhatsApp or email or Discord in case you run into problems
+Please message me (Harish) on WhatsApp or email or Discord in case you run into problems or simply want someone to guinea-pig your quiz
