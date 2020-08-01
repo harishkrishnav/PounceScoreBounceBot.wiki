@@ -1,0 +1,11 @@
+
+* Discord has a limit of 8MB per attachment. If you can't fit the slides into one PDF, you can `!loadFile` one of them, run through the deck and then upload another and `!loadFile` again.
+* Use the commands `!announce message or link` or `!shout multi word message that might have links` to send links to AV files. If they are under 8MB, you could upload them to a channel and right click that message, copy message ID and `!shout the messageID`
+* When uploading to the file-upload channel, after clicking the plus button there is a textbox which accepts optional comments. Type `!loadFile` here itself to avoid worrying about the last message in the file-upload channel needing to be a PDF.
+* Consider having exactly identical safety slides. The bot can display some time-based stats after every pounce with this.
+* If for some weird reason the bot seems to have skipped a slide, use the command `!prev` to go back and send the slide that has been missed. At any point during the quiz, do not use `!n` unless you're really sure that you want to move to the next slide. 
+* Underneath every pounce are 4 buttons for +10 (green), -5 (red). 5 (blue) and 0 (the duck). After a button is clicked, an eye appears indicating that the pounce is seen. Scores are handled automatically when a button is clicked.
+* There is a channel called points-table which would have the scores of a team and buttons for -5, 0, +1, ...+10. Click on a button to award that score to the team. There is a small delay before the score is affected when the votecount of the button you clicked would be 2 (while everything else is 1). * * This delay is to tell you which button you clicked. The scores will update automatically and the numbers next to the team name have the latest scores.
+* Use the command `!cp` or `!pc` to send a notice to all teams that pounces have closed
+* At any time (even when the quiz is not started), you can run the command `!archiveAll` to save all team chats into text files in case you want to refer to them later.
+* Use the command `!resetRoles` to remove all team roles and `!kickAll` to remove non-quizmasters from the server. Those kicked out will need another invite link to join. 
